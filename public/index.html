@@ -1,0 +1,32 @@
+<html>
+    <head>
+        <title>Streaming Markdown Parser</title>
+        <style>
+            body { font-family: Arial, sans-serif; margin: 20px; }
+            #markdownContainer { 
+                border: 1px solid #ddd; 
+                padding: 20px; 
+                margin: 20px 0; 
+                min-height: 200px;
+                background: white;
+            }
+            button { 
+                padding: 10px 20px; 
+                margin: 5px; 
+                font-size: 16px;
+                cursor: pointer;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Streaming Markdown Parser</h1>
+        <p>Click "STREAM" to see the markdown parser in action. Click "RESET" to clear the output.</p>
+        
+        <button onclick="runStream()">STREAM</button>
+        <button onclick="resetContainer()">RESET</button>
+        
+        <div id="markdownContainer"></div>
+        
+        <script src="./MarkdownParser.js"></script>
+    </body>
+</html>
